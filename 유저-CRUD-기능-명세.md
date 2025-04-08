@@ -1,5 +1,32 @@
-Welcome to the practice_back wiki!
 ## 유저 CRUD 기능 명세
+
+## User Table
+
+```
+Table users {
+
+id char(36) [pk,  note:  'UUID']
+
+email varchar(255) [not  null,  unique]
+
+password varchar(255) [not  null]
+
+nick_name varchar(30) [not  null,  note:  '닉네임 또는 사용자 이름']
+
+is_active boolean [not  null,  default: true,  note:  '활성 상태 여부']
+
+role enum('user',  'admin') [not  null,  default:  'user',  note:  '유저 권한']
+
+created_at datetime [default:  `CURRENT_TIMESTAMP`,  note:  '생성일']
+
+updated_at datetime [default:  `CURRENT_TIMESTAMP`,  note:  '수정일']
+
+deleted_at datetime [note:  '삭제일시']
+
+}
+```
+
+![스크린샷 2025-04-08 오후 9 29 03](https://github.com/user-attachments/assets/4b54313e-25eb-46a0-aad4-72c307fe3148)
 
 
 **1. 회원가입 (Signup)**
