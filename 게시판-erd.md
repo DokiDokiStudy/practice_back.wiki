@@ -2,6 +2,7 @@ https://dbdiagram.io/d/Copy-of-Untitled-Diagram-6819dfdf5b2fc4582f67efe5
 
 <img width="966" alt="스크린샷 2025-05-08 오전 12 14 18" src="https://github.com/user-attachments/assets/4e898120-adcf-4cac-9055-791270dd0ad4" />
 
+```
 Table users {
   id char(36) [pk, note: 'UUID']
   email varchar(255) [not null, unique]
@@ -55,6 +56,7 @@ Table commentLikes {
   primary key (commentId, userId)
   createdAt datetime [default: `CURRENT_TIMESTAMP`]
 }
+```
 
 관계 | 설명
 -- | --
